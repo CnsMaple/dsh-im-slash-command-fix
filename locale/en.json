@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "IM slash command fix",
+    "description": "Restores slash commands (/help, /status, /stop, /clear, /new, /compact, ...) in IM chats such as Feishu/Lark, where the connector's normalize() wraps plain text in a <p> paragraph that dsh-im's command parser does not look inside. It runs just before IM intake and hoists a single command paragraph to the message level, only for command-shaped messages and without editing node_modules."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "@local/dsh-im-slash-command-fix",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Restore IM slash commands when normalize() wraps inbound text in a <p> paragraph.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
