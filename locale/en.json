@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "IM slash command fix",
-    "description": "Restores slash commands (/help, /status, /stop, /clear, /new, /compact, ...) in IM chats such as Feishu/Lark, where the connector's normalize() wraps plain text in a <p> paragraph that dsh-im's command parser does not look inside. It runs just before IM intake and hoists a single command paragraph to the message level, only for command-shaped messages and without editing node_modules."
+    "title": "IM reply enhancer",
+    "description": "Enhances IM replies: keeps the slash-command fix (commands such as /help, /status, /stop, /clear, /new and /compact were lost when normalize() wrapped text in a <p> paragraph), adds OnIt -> CheckMark feedback reactions on a Feishu/Lark message, and makes text replies threaded by default (stay in the existing thread, or create one on the message)."
   }
 }

@@ -1,9 +1,9 @@
 {
-  "name": "@local/dsh-im-slash-command-fix",
-  "version": "1.0.0",
+  "name": "@local/dsh-im-reply-enhancer",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
-  "description": "Restore IM slash commands when normalize() wraps inbound text in a <p> paragraph.",
+  "description": "Enhance IM replies: restore slash commands, add OnIt → CheckMark feedback reactions, and make Feishu/Lark replies threaded by default.",
   "exports": {
     ".": "./index.js",
     "./locale/*.json": "./locale/*.json",

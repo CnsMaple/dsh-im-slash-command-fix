@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "IM 斜杠指令修复",
-    "description": "修复飞书/Lark 等 IM 聊天中斜杠指令（/help、/status、/stop、/clear、/new、/compact…）失效的问题：连接器的 normalize() 会把纯文本包进 <p> 段落，而 dsh-im 的指令解析只看 <message> 的直接子节点。本插件在 IM 接入之前，把仅含一条指令的段落提升到消息层级，只处理形如指令的消息，且不改动 node_modules。"
+    "title": "IM 回复增强",
+    "description": "增强 IM 聊天中的回复体验：保留 slash 指令修复（/help、/status、/stop、/clear、/new、/compact 等被 normalize() 包进 <p> 后失效的问题）；在飞书/Lark 中，收到消息时先给原消息加「OnIt」表情，处理结束后改为「CheckMark」；文字回复默认使用话题（thread）方式——原消息在话题内就留在原话题，否则以该消息为根新建话题。"
   }
 }

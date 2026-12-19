@@ -1,10 +1,7 @@
-# Fix for deepseek-harness discussion #14504.
-# Slash commands (/help, /status, /stop, /clear, /new, /compact, ...) are dropped in
-# IM chats because dsh-im's parseCommand() only inspects the direct children of
-# <message>, while the connector/adapter's normalize() wraps plain text in a <p>
-# paragraph node. This Host plugin runs just before IM intake and hoists a single
-# command-bearing <p> to the message level, so the command parses again. It does not
-# modify any file under node_modules.
+# IM reply enhancer: keeps the slash-command fix for dsh-im and adds two Feishu/Lark
+# reply behaviours — OnIt -> CheckMark feedback reactions on the user's message, and
+# threaded replies by default (a quoted message's thread is kept, or a new thread is
+# created on that message). Host-only; no file under node_modules is modified.
 - insert:
-    - id: im-slash-command-fix
-      name: '@local/dsh-im-slash-command-fix'
+    - id: im-reply-enhancer
+      name: '@local/dsh-im-reply-enhancer'
